@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="morning">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf5ec">
+<meta name="description" content="Shreya Srinivasan Bharadwaj — computer science, thoughtful technology, poetry and everything in between. Explore my work and creative interests.">
+<title>Shreya Srinivasan Bharadwaj | Cozy Pixel Room</title>
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('shreya-theme')==='night'?'night':'morning'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="nav-wrap">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-name">Shreya Srinivasan Bharadwaj<span class="brand-dot" aria-hidden="true">.</span><small>THE PIXEL ROOM</small></span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#archive">Archive</a><a href="#resume">Résumé</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="theme-toggle" role="group" aria-label="Room lighting">
+       <button id="morning" aria-pressed="true" title="Morning mode"><span aria-hidden="true">☀</span><span>Morning</span></button>
+       <button id="night" aria-pressed="false" title="Night mode"><span aria-hidden="true">☾</span><span>Night</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section id="home" class="hero shell">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="tiny-star">✦</span> COMPUTER SCIENCE · CREATIVE WRITING</div>
+      <h1>Hi, I’m <em>Shreya.</em></h1>
+      <p class="intro">I build thoughtful software, explore the stories hidden in data, and collect words along the way.</p>
+      <p class="hero-meta"><span class="location-dot"></span> M.S. Computer Science, NYU Tandon</p>
+      <div class="hero-actions"><a href="#projects" class="btn primary">Explore my work</a><a href="#resume" class="btn secondary">View résumé</a></div>
+      <div class="mini-note"><span class="pixel-heart" aria-hidden="true">♥</span><span>Code, curiosity & a little poetry.</span></div>
+    </div>
+    <div class="room-frame">
+      <div class="window-top"><div class="window-left"><span class="window-controls" aria-hidden="true"><i></i><i></i><i></i></span><span>shreya's room</span></div><span class="room-status" id="room-status">☀ Morning light</span></div>
+      <div class="room-scene" id="room-scene">
+        <img class="room-art day-art" src="room-day.png" alt="Sunny pixel-art study with a bookshelf, computer, plants and sleeping cat">
+        <img class="room-art night-art" src="room-night.png" alt="The same study at night with moonlight and warm lights">
+        <a href="#archive" class="hotspot hot-archive" aria-label="Open archive: bookshelf"><span>▤</span> Archive</a>
+        <a href="#about" class="hotspot hot-about" aria-label="Open about: wall decoration"><span>♡</span> About</a>
+        <a href="#projects" class="hotspot hot-projects" aria-label="Open projects: computer"><span>⌘</span> Projects</a>
+        <a href="#contact" class="hotspot hot-contact" aria-label="Open contact: desk"><span>✉</span> Contact</a>
+        <a href="#resume" class="hotspot hot-resume" aria-label="Open résumé: drawer"><span>▧</span> Résumé</a>
+        <button class="cat-spot" id="cat-button" aria-label="Say hello to the room's cat" title="Gently pet the cat">♥</button>
+        <span id="cat-message" class="cat-message" role="status"></span>
+      </div>
+      <div class="window-bottom"><span class="room-hint"><span aria-hidden="true">✧</span> Click around the room to explore.</span><span class="room-mode" id="room-mode">DAY MODE</span></div>
+    </div>
+  </section>
+  <div class="shell room-shortcuts" aria-label="Quick navigation">
+    <a href="#about"><span class="shortcut-icon peach">♡</span><span>About <small>My story</small></span></a>
+    <a href="#projects"><span class="shortcut-icon lavender">⌘</span><span>Projects <small>What I build</small></span></a>
+    <a href="#archive"><span class="shortcut-icon sage">▤</span><span>Archive <small>Words & wonders</small></span></a>
+    <a href="#resume"><span class="shortcut-icon yellow">▧</span><span>Résumé <small>My experience</small></span></a>
+    <a href="#contact"><span class="shortcut-icon peach">✉</span><span>Contact <small>Say hello</small></span></a>
+  </div>
+
+  <section class="shell section" id="about">
+    <div class="section-top"><div><div class="eyebrow"><span class="tiny-star">✦</span> ABOUT</div><h2>A little about me<span class="accent">.</span></h2></div><span class="section-symbol">♡</span></div>
+    <div class="about-layout">
+      <article class="panel story">
+        <p class="lead">I'm a computer science graduate with an interest in the intersection of software engineering, AI, data and creativity.</p>
+        <p>My technical work spans full-stack applications, natural language processing, data visualization, and machine learning. I enjoy building systems that turn complex information into useful, human-centered experiences.</p>
+        <p>Beyond code, I write poetry, enjoy word games, and have contributed to over ten poetry anthologies. I also blog on WordPress, with readers in more than 30 countries.</p>
+        <div class="interest-tags"><span>Software engineering</span><span>AI / NLP</span><span>Data storytelling</span><span>Poetry</span><span>Word games</span></div>
+      </article>
+      <aside class="panel edu">
+        <h3>Education</h3>
+        <div class="education-item"><span class="edu-icon lavender">✦</span><div><h4>New York University</h4><p>M.S. Computer Science</p><small>Aug 2024 – May 2026 · Brooklyn, NY</small><div class="achievement">3.87 / 4.0 GPA</div></div></div>
+        <div class="education-item"><span class="edu-icon sage">✦</span><div><h4>Visvesvaraya Technological University</h4><p>B.E. Computer Science and Engineering</p><small>Dec 2020 – May 2024 · Shivamogga, India</small><div class="achievement">9.37 / 10 GPA · College rank 4</div></div></div>
+      </aside>
+    </div>
+    <div class="subheading"><h3>Technical toolkit</h3></div>
+    <div class="skill-grid">
+      <article class="panel skill-card"><span class="skill-icon lavender">{ }</span><h4>Programming</h4><p>Python, Java, C, JavaScript, SQL, HTML, CSS</p></article>
+      <article class="panel skill-card"><span class="skill-icon sage">▦</span><h4>Frameworks & AI</h4><p>React, Node.js, Next.js, PyTorch, LangChain, scikit-learn, Pandas, NumPy</p></article>
+      <article class="panel skill-card"><span class="skill-icon peach">▥</span><h4>Data & visualization</h4><p>Tableau, Power BI, D3.js, Matplotlib, Seaborn, Excel, Qualtrics</p></article>
+      <article class="panel skill-card"><span class="skill-icon yellow">⌘</span><h4>Tools & collaboration</h4><p>Git, GCP, Firebase, Jira, Notion, Figma, Agile, VS Code</p></article>
+    </div>
+  </section>
+  <section class="shell section" id="projects">
+    <div class="section-top"><div><div class="eyebrow"><span class="tiny-star">✦</span> PROJECTS</div><h2>Things I’ve built<span class="accent">.</span></h2><p>Selected academic and personal work, from full-stack apps to real-time intelligence.</p></div><span class="section-symbol">⌘</span></div>
+    <div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="web" aria-pressed="false">Web development</button><button class="filter" data-filter="data" aria-pressed="false">Data & visualization</button><button class="filter" data-filter="ai" aria-pressed="false">AI & ML</button></div>
+    <div class="projects-grid">
+      <article class="panel project" data-tags="web">
+        <div class="project-visual tapovan" aria-hidden="true"><div class="app-preview"><div class="app-top"><span>✿</span><span>My Tapovan</span></div><div class="app-content"><div class="app-sun">☀</div><b>A little moment of calm</b><div class="app-line"></div><div class="app-moods"><span>♡</span><span>☀</span><span>☾</span><span>✦</span></div><div class="app-calendar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="visual-caption">Concept illustration</span></div>
+        <div class="project-body"><div class="project-category">FULL-STACK WEB APP</div><h3>My Tapovan</h3><p>A mindfulness app with cross-device sync, audio journaling and calendar-based mood insights. Implemented row-level security to isolate user data and manage publishing permissions.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Cloudflare</span></div><a class="project-link" href="https://my-tapovan.pages.dev/" target="_blank" rel="noopener noreferrer">Visit live project</a></div>
+      </article>
+      <article class="panel project" data-tags="data">
+        <div class="project-visual brfss" aria-hidden="true"><div class="data-preview"><div class="chart-title">Chronic disease risk</div><div class="chart-bars"><i style="--bar:42%"></i><i style="--bar:71%"></i><i style="--bar:56%"></i><i style="--bar:88%"></i><i style="--bar:66%"></i><i style="--bar:94%"></i><i style="--bar:50%"></i></div><div class="chart-legend"><i></i><i></i><i></i></div></div><span class="visual-caption">Concept illustration</span></div>
+        <div class="project-body"><div class="project-category">DATA VISUALIZATION</div><h3>BRFSS Chronic Diseases Dataset Analysis</h3><p>Analyzed 100k+ health records across 19 variables to identify risk patterns. Designed six interactive D3.js visualizations to communicate public health insights.</p><div class="tags"><span>JavaScript</span><span>D3.js</span><span>Data analysis</span></div><a class="project-link" href="https://observablehq.com/d/3df75c82a51a7396" target="_blank" rel="noopener noreferrer">Explore visualizations</a></div>
+      </article>
+      <article class="panel project" data-tags="ai">
+        <div class="project-visual pneumonia" aria-hidden="true"><div class="scan-preview"><div class="scan-head"><i></i><i></i><i></i><span>VGG-16</span></div><div class="scan-body"><span class="scan-cross">✚</span><div class="scan-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="scan-stats"><div></div><div></div><div></div></div></div></div><span class="visual-caption">Concept illustration</span></div>
+        <div class="project-body"><div class="project-category">DEEP LEARNING</div><h3>Automated Pneumonia Detection System</h3><p>Developed a VGG-16 model for chest X-ray classification and an end-to-end AI pipeline to preprocess 7,000+ X-rays for automated detection research.</p><div class="tags"><span>Python</span><span>VGG-16</span><span>Deep learning</span></div><a class="project-link" href="https://github.com/Shreya-S-Bharadwaj/AutomatedPneumoniaDetectionProject.git" target="_blank" rel="noopener noreferrer">View source code</a></div>
+      </article>
+      <article class="panel project" data-tags="ai data">
+        <div class="project-visual mutation" aria-hidden="true"><div class="pipeline-preview"><div><i>Kafka</i><span>· · ·</span><i>Spark</i></div><div class="pipe-down">⋮</div><div><i>SBERT</i><span>· · ·</span><i>MongoDB</i></div><div class="pipe-down">⋮</div><div class="pipe-end">Semantic drift</div></div><span class="visual-caption">Concept illustration</span></div>
+        <div class="project-body"><div class="project-category">REAL-TIME NLP & DATA ENGINEERING</div><h3>Disinformation Topic Mutation Tracking</h3><p>Architected a Kafka and Spark pipeline for real-time semantic drift detection with SBERT and cosine similarity. Implemented five-second micro-batches and scalable MongoDB storage.</p><div class="tags"><span>Kafka</span><span>Spark</span><span>MongoDB</span><span>Flask</span><span>Chart.js</span></div><a class="project-link" href="https://github.com/Shreya-S-Bharadwaj/Disinformation-Topics-Mutation-Tracking-System" target="_blank" rel="noopener noreferrer">View source code</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="shell section" id="resume">
+    <div class="section-top"><div><div class="eyebrow"><span class="tiny-star">✦</span> RÉSUMÉ</div><h2>My experience<span class="accent">.</span></h2><p>Professional experience, education, leadership and achievements.</p></div><a class="btn primary download" href="Shreya_Resume.pdf" download>Download PDF</a></div>
+    <div class="resume-layout">
+      <article class="panel experience"><h3>Work experience</h3>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-dot"></span><small>Nov 2025 – Dec 2025</small><h4>ABET Accreditation Graduate Assistant</h4><p class="organization">NYU Computer Science Department · Brooklyn, NY</p><ul><li>Automated Excel data processing with Python ETL pipelines, reducing manual effort by 70%.</li><li>Organized and standardized student assessment data for audit-ready accreditation reporting.</li></ul></div>
+          <div class="timeline-item"><span class="timeline-dot"></span><small>Aug 2023 – Sept 2023</small><h4>Backend AI Developer Intern</h4><p class="organization">Ekathva Innovations Pvt Ltd · Shivamogga, India</p><ul><li>Developed a BERT-based grammar checker and optimized GPU-accelerated NLP workflows.</li><li>Collaborated with engineering and product teams to align deliverables with user needs.</li></ul></div>
+        </div>
+      </article>
+      <article class="panel achievements"><h3>Leadership & recognition</h3>
+        <ul class="recognitions"><li><span>✦</span><div><strong>Graduate Orientation Leader & Peer Mentor</strong><small>NYU · Coordinated a three-day graduate orientation.</small></div></li><li><span>✦</span><div><strong>Vice President (Marketing), TechSHRM</strong><small>NYU Tandon · People Analytics</small></div></li><li><span>✦</span><div><strong>Ranked 1st nationwide, NPTEL</strong><small><a href="https://drive.google.com/drive/folders/1_eBBNEYkn_nRvD1Vq5Dis0epfO_Ijxnq" target="_blank" rel="noopener noreferrer">Data Structures and Algorithms in Java (2023)</a></small></div></li><li><span>✦</span><div><strong>NIAS-MAIYA Prodigy Fellow (2019)</strong><small>Selected from 400+ students.</small></div></li><li><span>✦</span><div><strong>Braze Customer Engagement Skills Certified (2025)</strong><small><a href="https://www.credly.com/badges/b316f5bc-f0fe-4659-93aa-f71f9589eaea/public_url" target="_blank" rel="noopener noreferrer">View credential</a></small></div></li><li><span>✦</span><div><strong>Content Creator & Communications Intern</strong><small>NGO · Contributed to approximately 22% growth in organizational reach.</small></div></li></ul>
+      </article>
+    </div>
+    <div class="resume-preview"><a href="Shreya_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">Open résumé PDF</a><span>Includes full education, experience, projects and skills.</span></div>
+  </section>
+  <section class="shell section" id="archive">
+    <div class="section-top"><div><div class="eyebrow"><span class="tiny-star">✦</span> ARCHIVE</div><h2>Between the lines<span class="accent">.</span></h2><p>A little corner for my world beyond software.</p></div><span class="section-symbol">▤</span></div>
+    <div class="archive-layout">
+      <article class="panel writing-card"><div class="book-art" aria-hidden="true"><div class="book b1"><span>WORDS</span><i></i></div><div class="book b2"><span>POETRY</span><i></i></div><div class="book b3"><span>NOTES</span><i></i></div><div class="book b4"><span>✦</span></div><div class="bookshelf"></div><div class="book-star">✧</div></div><div class="writing-body"><h3>My writing & poetry</h3><p>WordPress blogger with a readership across 30+ countries and co-author of 10+ poetry anthologies since 2022.</p><a href="https://maktubiwrite.wordpress.com" class="btn secondary" target="_blank" rel="noopener noreferrer">Visit my writing blog</a></div></article>
+      <article class="panel game-card"><div class="game-title"><span class="shortcut-icon yellow">Aa</span><div><h3>Word corner</h3><p>A tiny anagram to untangle.</p></div></div><p id="clue">Clue: A place to grow flowers.</p><div id="answer-tiles" class="answer-tiles" aria-label="Your answer"></div><div id="letter-tiles" class="letter-tiles" aria-label="Available letters"></div><div class="game-actions"><button class="btn secondary" id="clear-word">Clear</button><button class="btn primary" id="check-word">Check</button><button class="text-button" id="next-word">New word</button></div><p id="word-feedback" role="status"></p></article>
+    </div>
+  </section>
+  <section class="shell section" id="contact">
+    <div class="contact-panel panel"><div><div class="eyebrow"><span class="tiny-star">✦</span> CONTACT</div><h2>Let’s connect<span class="accent">.</span></h2><p>Have a project, opportunity, or interesting idea to share? I'd love to hear from you.</p><div class="contact-actions"><a class="btn primary" href="mailto:shreya.srinivasan.bharadwaj@gmail.com">Send an email</a><a href="https://www.linkedin.com/in/shreya-srinivasan-bharadwaj-b78b23203" class="btn secondary" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div><div class="envelope" aria-hidden="true"><span>✉</span><i>♥</i><b>✧</b></div></div>
+  </section>
+</main>
+<footer class="shell footer"><div><a class="brand" href="#home"><span class="brand-mark">✦</span><span class="brand-name">Shreya Srinivasan Bharadwaj<span class="brand-dot" aria-hidden="true">.</span></span></a><p>Built with curiosity & a little pixel magic.</p></div><a href="#home" class="back-top">Back to the room</a></footer>
+<div id="pixel-traveler" class="pixel-traveler" aria-hidden="true" hidden><canvas id="traveler-sprite" width="24" height="32"></canvas></div>
+<script src="script.js"></script>
+<script src="scroll-story.js"></script>
+</body>
+</html>
